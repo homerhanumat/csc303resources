@@ -1,0 +1,105 @@
+---
+title: Some Data
+---
+
+## Tidy Presidents
+
+The following table gives some information about past U.S. Presidents.
+
+```{=html}
+<div class="table-responsive">
+    <table class="table table-hover table-bordered">
+        <tr>
+            <th>First Name</th>
+            <th>Last Name</th>
+            <th>Took Office</th>
+            <th>Left Office</th>
+            <th>States</th>
+        </tr>
+        <tr>
+            <td>Abraham</td>
+            <td>Lincoln</td>
+            <td>1861</td>
+            <td>1865</td>
+            <td>NA</td>
+        </tr>
+        <tr>
+            <td>George</td>
+            <td>Washington</td>
+            <td>1791</td>
+            <td>1799</td>
+            <td>16</td>
+        </tr>
+        <tr>
+            <td>Martin</td>
+            <td>Van Buren</td>
+            <td>1837</td>
+            <td>1841</td>
+            <td>26</td>
+        </tr>
+    </table>
+</div>
+```
+
+## Recent Princes
+
+The following table gives counts of the number of male babies born with the name "Prince", for each year from 1995 to 2017.
+
+|name  |count|year|
+|------|-----|----|
+|Prince|73   |1978|
+|Prince|92   |1979|
+|Prince|131  |1980|
+|Prince|146  |1981|
+|Prince|137  |1982|
+|Prince|167  |1983|
+|Prince|206  |1984|
+|Prince|195  |1985|
+|Prince|150  |1986|
+|Prince|122  |1987|
+|Prince|138  |1988|
+|Prince|134  |1989|
+|Prince|126  |1990|
+|Prince|135  |1991|
+|Prince|129  |1992|
+|Prince|118  |1993|
+|Prince|95   |1994|
+|Prince|105  |1995|
+|Prince|96   |1996|
+|Prince|123  |1997|
+|Prince|172  |1998|
+|Prince|152  |1999|
+|Prince|176  |2000|
+|Prince|164  |2001|
+|Prince|161  |2002|
+|Prince|202  |2003|
+|Prince|228  |2004|
+|Prince|231  |2005|
+|Prince|247  |2006|
+|Prince|273  |2007|
+|Prince|302  |2008|
+|Prince|351  |2009|
+|Prince|498  |2010|
+|Prince|550  |2011|
+|Prince|593  |2012|
+|Prince|630  |2013|
+|Prince|753  |2014|
+|Prince|822  |2015|
+|Prince|1008 |2016|
+|Prince|978  |2017|
+
+
+
+## Recent Taylors
+
+The following table gives counts of the number of babies born with the name "Taylor", for each sex and each year from 1995 to 2013.
+
+```{=html}
+<div id="recent-taylors-table" class="table-responsive">
+</div>
+<script type="text/javascript" src="custom.js"></script>
+```
+
+
+
+

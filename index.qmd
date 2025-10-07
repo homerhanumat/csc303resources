@@ -1,0 +1,5 @@
+---
+title: "Welcome to the CSC 303 Resources Site"
+---
+
+This is where we post selected resources for students in CSC 303.

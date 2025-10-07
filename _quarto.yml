@@ -1,0 +1,22 @@
+project:
+  type: website
+  output-dir: docs
+  resources: data
+
+website:
+  title: "CSC 303 Resources"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: tidypres/
+        text: Some Tables
+
+format:
+  html:
+    theme: cosmo
+    toc: true
+
+
+
+

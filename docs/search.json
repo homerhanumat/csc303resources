@@ -1,0 +1,37 @@
+[
+  {
+    "objectID": "tidypres/index.html",
+    "href": "tidypres/index.html",
+    "title": "Some Data",
+    "section": "",
+    "text": "The following table gives some information about past U.S. Presidents.\n\n    \n\n\n\nFirst Name\nLast Name\nTook Office\nLeft Office\nStates\n\n\nAbraham\nLincoln\n1861\n1865\nNA\n\n\nGeorge\nWashington\n1791\n1799\n16\n\n\nMartin\nVan Buren\n1837\n1841\n26"
+  },
+  {
+    "objectID": "tidypres/index.html#tidy-presidents",
+    "href": "tidypres/index.html#tidy-presidents",
+    "title": "Some Data",
+    "section": "",
+    "text": "The following table gives some information about past U.S. Presidents.\n\n    \n\n\n\nFirst Name\nLast Name\nTook Office\nLeft Office\nStates\n\n\nAbraham\nLincoln\n1861\n1865\nNA\n\n\nGeorge\nWashington\n1791\n1799\n16\n\n\nMartin\nVan Buren\n1837\n1841\n26"
+  },
+  {
+    "objectID": "tidypres/index.html#recent-princes",
+    "href": "tidypres/index.html#recent-princes",
+    "title": "Some Data",
+    "section": "Recent Princes",
+    "text": "Recent Princes\nThe following table gives counts of the number of male babies born with the name “Prince”, for each year from 1995 to 2017.\n\n\n\nname\ncount\nyear\n\n\n\n\nPrince\n73\n1978\n\n\nPrince\n92\n1979\n\n\nPrince\n131\n1980\n\n\nPrince\n146\n1981\n\n\nPrince\n137\n1982\n\n\nPrince\n167\n1983\n\n\nPrince\n206\n1984\n\n\nPrince\n195\n1985\n\n\nPrince\n150\n1986\n\n\nPrince\n122\n1987\n\n\nPrince\n138\n1988\n\n\nPrince\n134\n1989\n\n\nPrince\n126\n1990\n\n\nPrince\n135\n1991\n\n\nPrince\n129\n1992\n\n\nPrince\n118\n1993\n\n\nPrince\n95\n1994\n\n\nPrince\n105\n1995\n\n\nPrince\n96\n1996\n\n\nPrince\n123\n1997\n\n\nPrince\n172\n1998\n\n\nPrince\n152\n1999\n\n\nPrince\n176\n2000\n\n\nPrince\n164\n2001\n\n\nPrince\n161\n2002\n\n\nPrince\n202\n2003\n\n\nPrince\n228\n2004\n\n\nPrince\n231\n2005\n\n\nPrince\n247\n2006\n\n\nPrince\n273\n2007\n\n\nPrince\n302\n2008\n\n\nPrince\n351\n2009\n\n\nPrince\n498\n2010\n\n\nPrince\n550\n2011\n\n\nPrince\n593\n2012\n\n\nPrince\n630\n2013\n\n\nPrince\n753\n2014\n\n\nPrince\n822\n2015\n\n\nPrince\n1008\n2016\n\n\nPrince\n978\n2017"
+  },
+  {
+    "objectID": "tidypres/index.html#recent-taylors",
+    "href": "tidypres/index.html#recent-taylors",
+    "title": "Some Data",
+    "section": "Recent Taylors",
+    "text": "Recent Taylors\nThe following table gives counts of the number of babies born with the name “Taylor”, for each sex and each year from 1995 to 2013."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Welcome to the CSC 303 Resources Site",
+    "section": "",
+    "text": "This is where we post selected resources for students in CSC 303."
+  }
+]
